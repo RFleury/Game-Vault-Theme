@@ -12,17 +12,6 @@ https://github.com/RetroPie/RetroPie-Setup/wiki/Creating-Your-Own-EmulationStati
 
 ======================================
 
-License
-
-This theme is being actively developed, a great deal of work has been put into the theme.
-
-You are free to modify the theme for your personal use only - please do not share modified versions of this theme.
-
-Commercial distribution is prohibited
-
-======================================
-
-
 
 ![2018-03-06 1](https://user-images.githubusercontent.com/5437692/37016585-c6f49004-20eb-11e8-90ba-597a67fc9c9e.png)
 ![2018-03-06 4](https://user-images.githubusercontent.com/5437692/37016586-c716c8c2-20eb-11e8-9eda-cae6c23a6452.png)
